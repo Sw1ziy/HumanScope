@@ -1,17 +1,17 @@
 {
   "name": "humanscope",
-  "version": "1.0.1",
-  "description": "Написание и редактура текстов по выводам StoryScope",
+  "version": "1.0.2",
+  "description": "Написание и редактура текстов по выводам StoryScope / Writing and editing with StoryScope",
   "skills": "./skills/",
   "interface": {
     "displayName": "HumanScope",
-    "shortDescription": "Редактура по StoryScope",
-    "longDescription": "HumanScope помогает писать и редактировать рассказы, письма и инструкции. Навык обращается к приложенному исследованию StoryScope, учитывает жанр и проверяет, как построен готовый текст.",
+    "shortDescription": "Edit / Редактура · StoryScope",
+    "longDescription": "HumanScope помогает писать и редактировать рассказы, письма и инструкции. Навык обращается к приложенному исследованию StoryScope, учитывает жанр и проверяет, как построен готовый текст.\n\nHumanScope helps you write and edit stories, letters, and instructions. It consults the bundled StoryScope paper, takes the genre into account, and reviews the structure of the finished text.",
     "developerName": "HumanScope",
     "category": "Productivity",
     "capabilities": [
-      "Написание текстов",
-      "Редактирование текстов"
+      "Написание текстов / Writing",
+      "Редактирование текстов / Editing"
     ],
     "composerIcon": "./assets/humanscope.svg",
     "logo": "./assets/humanscope.svg"
