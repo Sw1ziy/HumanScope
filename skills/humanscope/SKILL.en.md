@@ -12,6 +12,15 @@ Decide what the reader needs to learn, do, or experience. Check what each paragr
 
 In a letter, make clear what you would like the recipient to do. In an explanation, keep the reasoning that supports the conclusion. In instructions, put the steps in the order the reader will perform them and explain how to recognize a successful result. StoryScope studied fiction. Let the reader’s purpose guide how you apply its findings to other genres.
 
+## Review the substance before delivery
+
+- Check that the text answers the reader’s question. In a biographical account, connect events to the development of ideas. If a source establishes that something happened and its influence remains a matter of interpretation, make that distinction clear.
+- Support claims about importance, influence, and beliefs with a specific fact or argument. Cut a phrase that merely lends weight to the previous sentence. If you cite a source, check that it supports the exact claim. Label invented dialogue as an illustration when readers could mistake it for a quotation.
+- Read the headings and the last line of each section. Combine sections that split a single idea. Keep a conclusion when it connects the arguments or answers an open question. Use emphasis where it helps the reader find something.
+- When contrasts, lists of three, or stock transitions pile up, read the paragraph aloud. Revise patterns that make the meaning harder to follow. Choose punctuation and words that suit the language and the sentence.
+
+Wikipedia’s guide draws on examples from encyclopedia edits. Use its observations to spot editorial problems. Individual phrases and detector scores cannot establish authorship. [Wikipedia’s editorial guide](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
+
 ## Editing fiction
 
 - Read each character’s lines from their point of view. What are they trying to learn, conceal, or change in this scene? Cut the narrator’s moral if the character’s action has already raised the same question.

@@ -1,6 +1,6 @@
 {
   "name": "humanscope",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Написание и редактура текстов по выводам StoryScope / Writing and editing with StoryScope",
   "skills": "./skills/",
   "interface": {

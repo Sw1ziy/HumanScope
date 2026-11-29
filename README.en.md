@@ -22,7 +22,7 @@ A short story calls for a different judgment. If a character silently clears a s
 
 ## Installation
 
-**ChatGPT.** If your workspace supports plugin uploads, download the [HumanScope plugin ZIP](https://github.com/Sw1ziy/HumanScope/releases/download/v1.0.2/HumanScope-1.0.2.zip) and upload it through the plugin directory. Install HumanScope and select **Try in chat**.
+**ChatGPT.** If your workspace supports plugin uploads, download the [HumanScope plugin ZIP](https://github.com/Sw1ziy/HumanScope/releases/download/v1.0.3/HumanScope-1.0.3.zip) and upload it through the plugin directory. Install HumanScope and select **Try in chat**.
 
 **Codex.** Copy the entire [humanscope folder](skills/humanscope) into your user skills directory. For example, ask “Use `$humanscope` to edit this email.”
 

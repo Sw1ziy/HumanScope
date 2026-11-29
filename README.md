@@ -18,7 +18,7 @@
 
 ## Использование
 
-В веб-версии ChatGPT с доступом к загрузке плагинов открой каталог плагинов и загрузи [ZIP плагина HumanScope](https://github.com/Sw1ziy/HumanScope/releases/download/v1.0.2/HumanScope-1.0.2.zip). Установи HumanScope и нажми «Попробовать в чате».
+В веб-версии ChatGPT с доступом к загрузке плагинов открой каталог плагинов и загрузи [ZIP плагина HumanScope](https://github.com/Sw1ziy/HumanScope/releases/download/v1.0.3/HumanScope-1.0.3.zip). Установи HumanScope и нажми «Попробовать в чате».
 
 Для Codex скопируй папку [humanscope](skills/humanscope) целиком в каталог пользовательских навыков. Пример обращения: «Используй $humanscope и отредактируй это письмо».
 
