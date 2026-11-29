@@ -4,6 +4,8 @@
 
 HumanScope is a ChatGPT and Codex plugin for writing and editing prose in Russian and English. Before editing, it reads the findings of the StoryScope study, considers the genre, and checks what each paragraph adds for the reader.
 
+[StoryScope research paper](https://arxiv.org/abs/2604.03136) · [HumanScope instructions](skills/humanscope/SKILL.en.md)
+
 ## Example
 
 > Edit this email to my professor. Keep my tone and make the request clearer.
@@ -26,6 +28,4 @@ A short story calls for a different judgment. If a character silently clears a s
 
 ## Credits
 
-Roma Liakhno (Sw1ziy) conceived HumanScope and defined its editorial rules. OpenAI Codex helped write the skill instructions and package the plugin. [Read the editorial instructions](skills/humanscope/SKILL.en.md).
-
-Jenna Russell, Rishanth Rajendhran, Chau Minh Pham, Mohit Iyyer, and John Wieting studied narrative patterns in fiction. Applying those findings to letters and instructions is an editorial choice made for HumanScope. [StoryScope paper](https://arxiv.org/abs/2604.03136) · [PDF in this repository](skills/humanscope/references/StoryScope.pdf)
+Рома Ляхно / Roman Liakhno — HumanScope

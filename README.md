@@ -4,6 +4,8 @@
 
 Плагин для ChatGPT и Codex, который помогает писать и редактировать тексты на русском и английском. Перед правкой навык читает выводы StoryScope, учитывает жанр и проверяет, что каждый абзац добавляет к тексту.
 
+[Исследование StoryScope](https://arxiv.org/abs/2604.03136) · [Инструкции HumanScope](skills/humanscope/SKILL.md)
+
 ## Пример
 
 > Отредактируй письмо преподавателю. Сохрани мою интонацию и сделай просьбу яснее.
@@ -22,6 +24,4 @@
 
 ## Авторство
 
-Рома Ляхно (Sw1ziy) предложил HumanScope и определил его редакторские правила. Инструкции навыка и упаковка плагина подготовлены с помощью OpenAI Codex. [Инструкции HumanScope](skills/humanscope/SKILL.md)
-
-В основе проекта лежит исследование художественной прозы Jenna Russell, Rishanth Rajendhran, Chau Minh Pham, Mohit Iyyer и John Wieting. Применение выводов к письмам и инструкциям — редакторское решение HumanScope. [Публикация StoryScope](https://arxiv.org/abs/2604.03136) · [PDF в репозитории](skills/humanscope/references/StoryScope.pdf)
+Рома Ляхно / Roman Liakhno — HumanScope
