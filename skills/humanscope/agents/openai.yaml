@@ -1,0 +1,3 @@
+interface:
+  display_name: "HumanScope"
+  short_description: "Написание и редактура текстов по выводам StoryScope"
